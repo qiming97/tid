@@ -1,0 +1,15 @@
+dist
+node_modules
+out
+*.zip
+.env
+.env.*
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+bun.lockb
+bun.lock
+bun.lockb.json
+bun.lockb.json.lock
+bun.lockb.json.lock.lock
+bun.lockb.json.lock.lock.lock
